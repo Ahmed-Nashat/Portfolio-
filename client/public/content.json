@@ -50,6 +50,54 @@
   ],
   "projects": [
     {
+      "id": "project-1796114215718",
+      "name": "ZiadFit — Online Fitness Coaching Platform",
+      "icon": "fitness_center",
+      "description": "A fitness coaching platform built for real clients and their coach. It brings training plans, workout tracking, and progress monitoring together in one place.\n\nClients can follow their plans, log sets, reps, and weights, review previous workouts, and see insights into their progress. The coach can manage clients, create and update training plans, review check-ins, and follow each client’s activity.",
+      "problem": "Online fitness coaching involved managing training plans, workout records, and client progress across spreadsheets and messages. This made it harder for clients to review their previous performance and for the coach to follow each client’s progress.\n\nThe challenge was to bring these workflows into one platform that clients could use during workouts and the coach could use to manage clients, adjust plans, and review their progress.",
+      "role": "",
+      "features": "Personalized training plans with exercise instructions and videos\n\nWorkout logging with previous-session comparisons\n\nProgress insights, training history, and body check-ins\n\nCoach dashboard for client and plan management\n\nEditable landing page with client transformations and offers",
+      "screenshots": "https://raw.githubusercontent.com/Ahmed-Nashat/ZiadFit/main/screenshots/ziadfit-homepage.png",
+      "githubUrl": "https://github.com/Ahmed-Nashat/ZiadFit",
+      "liveUrl": "https://ziadfit.vercel.app/",
+      "skills": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Redis",
+        "React",
+        "Vercel"
+      ]
+    },
+    {
+      "id": "project-1794839155508",
+      "name": "Saraha — Anonymous Messaging Platform",
+      "icon": "message",
+      "description": "Developed a full-stack anonymous messaging platform with an Angular frontend and a backend powered by Node.js, Express.js, and MongoDB. Designed RESTful APIs for the application's messaging workflows, with an emphasis on scalable backend architecture, secure authentication, and data management. Integrated JWT-based authentication, bcrypt password hashing, Zod request validation, Redis, and API security middleware including Helmet and rate limiting. Structured the application with maintainability, security, and separation of concerns in mind",
+      "problem": "Building an anonymous messaging platform requires balancing user privacy with secure authentication, efficient data management, and protection against API abuse. The main technical challenge was designing a maintainable backend architecture capable of supporting anonymous communication while protecting user accounts, validating incoming requests, and managing database interactions securely.",
+      "role": "Developed the application's backend using Node.js, Express.js, and MongoDB, focusing on RESTful API design, authentication, database modeling, and application security. Worked with JWT, bcrypt, Zod, Redis, and security middleware to build a structured backend. Also worked on the Angular frontend integration to connect the user interface with backend services.",
+      "features": "- Anonymous messaging functionality\n- RESTful API architecture using Node.js and Express.js\n- JWT-based authentication and access control\n- Secure password hashing using bcrypt\n- MongoDB database integration with Mongoose\n- Request validation using Zod\n- Redis integration\n- API security using Helmet and rate limiting\n- Angular frontend integration\n- Environment-based configuration and modular backend structure",
+      "screenshots": "",
+      "githubUrl": "https://github.com/Ahmed-Nashat/Saraha_App",
+      "liveUrl": "http://51.21.184.246/",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "TypeScript",
+        "MongoDB",
+        "Mongoose",
+        "Redis",
+        "JWT",
+        "REST",
+        "APIs",
+        "Zod",
+        "bcrypt",
+        "Helmet",
+        "API Security"
+      ]
+    },
+    {
       "id": "program-lms",
       "name": "program_lms",
       "icon": "school",
@@ -65,23 +113,6 @@
         "Express",
         "MongoDB",
         "React"
-      ]
-    },
-    {
-      "id": "secure-user-management",
-      "name": "secure_user_management",
-      "icon": "admin_panel_settings",
-      "description": "Desktop user-management application with modular authentication, SHA-256 password hashing, password-strength validation, and local CSV persistence.",
-      "problem": "",
-      "role": "",
-      "features": "",
-      "screenshots": "",
-      "githubUrl": "https://github.com/Ahmed-Nashat/Secure_User_Management_SHA256",
-      "liveUrl": "",
-      "skills": [
-        "Python",
-        "PyQt6",
-        "SHA-256"
       ]
     },
     {
@@ -123,54 +154,6 @@
         "API Integration",
         "Git",
         "GitHub"
-      ]
-    },
-    {
-      "id": "project-1794839155508",
-      "name": "Saraha — Anonymous Messaging Platform",
-      "icon": "message",
-      "description": "Developed a full-stack anonymous messaging platform with an Angular frontend and a backend powered by Node.js, Express.js, and MongoDB. Designed RESTful APIs for the application's messaging workflows, with an emphasis on scalable backend architecture, secure authentication, and data management. Integrated JWT-based authentication, bcrypt password hashing, Zod request validation, Redis, and API security middleware including Helmet and rate limiting. Structured the application with maintainability, security, and separation of concerns in mind",
-      "problem": "Building an anonymous messaging platform requires balancing user privacy with secure authentication, efficient data management, and protection against API abuse. The main technical challenge was designing a maintainable backend architecture capable of supporting anonymous communication while protecting user accounts, validating incoming requests, and managing database interactions securely.",
-      "role": "Developed the application's backend using Node.js, Express.js, and MongoDB, focusing on RESTful API design, authentication, database modeling, and application security. Worked with JWT, bcrypt, Zod, Redis, and security middleware to build a structured backend. Also worked on the Angular frontend integration to connect the user interface with backend services.",
-      "features": "- Anonymous messaging functionality\n- RESTful API architecture using Node.js and Express.js\n- JWT-based authentication and access control\n- Secure password hashing using bcrypt\n- MongoDB database integration with Mongoose\n- Request validation using Zod\n- Redis integration\n- API security using Helmet and rate limiting\n- Angular frontend integration\n- Environment-based configuration and modular backend structure",
-      "screenshots": "",
-      "githubUrl": "https://github.com/Ahmed-Nashat/Saraha_App",
-      "liveUrl": "http://51.21.184.246/",
-      "skills": [
-        "Node.js",
-        "Express.js",
-        "TypeScript",
-        "MongoDB",
-        "Mongoose",
-        "Redis",
-        "JWT",
-        "REST",
-        "APIs",
-        "Zod",
-        "bcrypt",
-        "Helmet",
-        "API Security"
-      ]
-    },
-    {
-      "id": "project-1796114215718",
-      "name": "ZiadFit — Online Fitness Coaching Platform",
-      "icon": "fitness_center",
-      "description": "A fitness coaching platform built for real clients and their coach. It brings training plans, workout tracking, and progress monitoring together in one place.\n\nClients can follow their plans, log sets, reps, and weights, review previous workouts, and see insights into their progress. The coach can manage clients, create and update training plans, review check-ins, and follow each client’s activity.",
-      "problem": "Online fitness coaching involved managing training plans, workout records, and client progress across spreadsheets and messages. This made it harder for clients to review their previous performance and for the coach to follow each client’s progress.\n\nThe challenge was to bring these workflows into one platform that clients could use during workouts and the coach could use to manage clients, adjust plans, and review their progress.",
-      "role": "",
-      "features": "Personalized training plans with exercise instructions and videos\n\nWorkout logging with previous-session comparisons\n\nProgress insights, training history, and body check-ins\n\nCoach dashboard for client and plan management\n\nEditable landing page with client transformations and offers",
-      "screenshots": "https://raw.githubusercontent.com/Ahmed-Nashat/ZiadFit/main/screenshots/ziadfit-homepage.png",
-      "githubUrl": "https://github.com/Ahmed-Nashat/ZiadFit",
-      "liveUrl": "https://ziadfit.vercel.app/",
-      "skills": [
-        "TypeScript",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Redis",
-        "React",
-        "Vercel"
       ]
     }
   ],
