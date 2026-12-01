@@ -57,7 +57,7 @@
       "description": "A fitness coaching platform built for real clients and their coach. It brings training plans, workout tracking, and progress monitoring together in one place.\n\nClients can follow their plans, log sets, reps, and weights, review previous workouts, and see insights into their progress. The coach can manage clients, create and update training plans, review check-ins, and follow each client’s activity.",
       "problem": "Online fitness coaching involved managing training plans, workout records, and client progress across spreadsheets and messages. This made it harder for clients to review their previous performance and for the coach to follow each client’s progress.\n\nThe challenge was to bring these workflows into one platform that clients could use during workouts and the coach could use to manage clients, adjust plans, and review their progress.",
       "role": "",
-      "features": "Personalized training plans with exercise instructions and videos\n\nWorkout logging with previous-session comparisons\n\nProgress insights, training history, and body check-ins\n\nCoach dashboard for client and plan management\n\nEditable landing page with client transformations and offers",
+      "features": "- Personalized training plans with exercise instructions and videos\n- Workout logging with previous-session comparisons\n- Progress insights, training history, and body check-ins\n- Coach dashboard for client and plan management\n- Editable landing page with client transformations and offers",
       "screenshots": "https://raw.githubusercontent.com/Ahmed-Nashat/ZiadFit/main/screenshots/ziadfit-homepage.png",
       "githubUrl": "https://github.com/Ahmed-Nashat/ZiadFit",
       "liveUrl": "https://ziadfit.vercel.app/",
