@@ -201,14 +201,14 @@
         .skills-evidence { margin-top: 1.5rem; display: grid; gap: .75rem; }
         .skills-evidence-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
         /* Content-sized bento cards: a final unpaired project fills the row. */
-        #projects > .grid { grid-template-columns: minmax(0, 1fr); }
+        #projects > .grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
         #projects .project-card { grid-column: auto; min-width: 0; display: flex; flex-direction: column; }
         #projects .project-card > div:first-child { gap: 1rem; }
         #projects .project-card > div:first-child > span:first-child { min-width: 0; overflow-wrap: anywhere; }
         #projects .project-card > div:first-child > .material-symbols-outlined { flex-shrink: 0; }
         #projects .project-moon-icon { flex-shrink: 0; }
         #projects .project-card > div:last-child { display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
-        #projects .project-card p { overflow-wrap: anywhere; }
+        #projects .project-card p { overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
         :is(#projects, .portfolio-dialog) .project-actions { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: auto; padding-top: 1.25rem; }
         :is(#projects, .portfolio-dialog) .project-actions .project-link, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .5rem .65rem; border: 1px solid #444; border-radius: 4px; text-decoration: none; font: inherit; font-size: 12px; line-height: 1.4; transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, background-color 180ms ease; }
         :is(#projects, .portfolio-dialog) .project-actions svg, :is(#projects, .portfolio-dialog) .project-actions .material-symbols-outlined { width: 18px; height: 18px; font-size: 18px; flex-shrink: 0; }
@@ -217,7 +217,7 @@
         @media (prefers-reduced-motion: reduce) { :is(#projects, .portfolio-dialog) .project-actions .project-link, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger { transition: none; } :is(#projects, .portfolio-dialog) .project-actions .project-link:hover, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger:hover { transform: none; } }
         @media (min-width: 640px) {
             #projects > .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            #projects .project-card { min-height: 18rem; }
+            #projects .project-card { min-height: 0; }
             #projects .project-card:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 0; }
         }
         @media (min-width: 1024px) {
