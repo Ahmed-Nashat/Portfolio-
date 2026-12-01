@@ -6,7 +6,7 @@ export const defaultContent = {
   site: {
     brand: 'start:dev',
     terminalTitle: 'app.js - start:dev',
-    role: 'Full-Stack Developer',
+    role: 'Backend Engineer',
     status: 'BUILDING_TO_LAST',
   },
   about: {
