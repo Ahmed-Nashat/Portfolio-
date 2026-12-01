@@ -4,7 +4,7 @@
     "terminalTitle": "app.js - start:dev",
     "role": "Backend developer",
     "status": "BUILDING_TO_LAST",
-    "skillsEvidence": false
+    "skillsEvidence": true
   },
   "about": {
     "intro": "Hey there! I’m a Backend Developer studying Software Industry & Multimedia at Alexandria University.",
@@ -46,7 +46,8 @@
     "SaaS Platforms",
     "Team Working ",
     "Problem Solving ",
-    "TypeScript"
+    "TypeScript ",
+    "GraphQL"
   ],
   "projects": [
     {
