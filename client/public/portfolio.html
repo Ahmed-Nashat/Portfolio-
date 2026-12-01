@@ -190,6 +190,9 @@
         .project-details-trigger, .skills-project { background: transparent; border: 1px solid #444; border-radius: 4px; color: #80dfb5; cursor: pointer; padding: .6rem .8rem; font: inherit; }
         .project-details-trigger:hover, .skills-project:hover { border-color: #80dfb5; }
         .portfolio-dialog { color: #e4e2e1; background: #1b1b1b; border: 1px solid #555; border-radius: 8px; width: min(720px, 90vw); max-height: 85vh; padding: 1.5rem; }
+        .dialog-close { border: 0; background: transparent; color: #80dfb5; cursor: pointer; min-height: 44px; padding: .5rem; font: inherit; }
+        .dialog-close:hover { color: #b6f5d6; }
+        .dialog-close:focus-visible { outline: 2px solid #80dfb5; outline-offset: 3px; border-radius: 3px; }
         .portfolio-dialog::backdrop { background: rgba(0,0,0,.8); }
         .portfolio-dialog h3 { font-size: 1.4rem; margin-bottom: 1rem; }
         .portfolio-dialog h4 { color: #bdbbff; margin-top: 1rem; }
@@ -206,12 +209,12 @@
         #projects .project-moon-icon { flex-shrink: 0; }
         #projects .project-card > div:last-child { display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
         #projects .project-card p { overflow-wrap: anywhere; }
-        #projects .project-actions { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: auto; padding-top: 1.25rem; }
-        #projects .project-actions .project-link, #projects .project-actions .project-details-trigger { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .5rem .65rem; border: 1px solid #444; border-radius: 4px; text-decoration: none; font: inherit; font-size: 12px; line-height: 1.4; transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, background-color 180ms ease; }
-        #projects .project-actions svg, #projects .project-actions .material-symbols-outlined { width: 18px; height: 18px; font-size: 18px; flex-shrink: 0; }
-        #projects .project-actions .project-link:hover, #projects .project-actions .project-details-trigger:hover { background: #68fcbf12; border-color: #68fcbf; transform: translateY(-2px); }
-        #projects .project-actions .project-link:focus-visible, #projects .project-actions .project-details-trigger:focus-visible { outline: 2px solid #68fcbf; outline-offset: 3px; }
-        @media (prefers-reduced-motion: reduce) { #projects .project-actions .project-link, #projects .project-actions .project-details-trigger { transition: none; } #projects .project-actions .project-link:hover, #projects .project-actions .project-details-trigger:hover { transform: none; } }
+        :is(#projects, .portfolio-dialog) .project-actions { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: auto; padding-top: 1.25rem; }
+        :is(#projects, .portfolio-dialog) .project-actions .project-link, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .5rem .65rem; border: 1px solid #444; border-radius: 4px; text-decoration: none; font: inherit; font-size: 12px; line-height: 1.4; transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, background-color 180ms ease; }
+        :is(#projects, .portfolio-dialog) .project-actions svg, :is(#projects, .portfolio-dialog) .project-actions .material-symbols-outlined { width: 18px; height: 18px; font-size: 18px; flex-shrink: 0; }
+        :is(#projects, .portfolio-dialog) .project-actions .project-link:hover, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger:hover { background: #68fcbf12; border-color: #68fcbf; transform: translateY(-2px); }
+        :is(#projects, .portfolio-dialog) .project-actions .project-link:focus-visible, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger:focus-visible { outline: 2px solid #68fcbf; outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) { :is(#projects, .portfolio-dialog) .project-actions .project-link, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger { transition: none; } :is(#projects, .portfolio-dialog) .project-actions .project-link:hover, :is(#projects, .portfolio-dialog) .project-actions .project-details-trigger:hover { transform: none; } }
         @media (min-width: 640px) {
             #projects > .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             #projects .project-card { min-height: 18rem; }
@@ -547,7 +550,7 @@ if (!request.isValid) {
     if (projectGrid && Array.isArray(savedContent.projects)) {
       const dialog = document.createElement('dialog'); dialog.className = 'portfolio-dialog'; dialog.setAttribute('aria-label', 'Project details'); document.body.append(dialog);
       const showProject = item => {
-        dialog.replaceChildren(); const close = document.createElement('button'); close.className = 'project-details-trigger'; close.textContent = 'CLOSE ×'; close.addEventListener('click', () => dialog.close()); dialog.append(close);
+        dialog.replaceChildren(); const close = document.createElement('button'); close.className = 'dialog-close'; close.textContent = 'CLOSE ×'; close.addEventListener('click', () => dialog.close()); dialog.append(close);
         const heading = document.createElement('h3'); heading.textContent = item.name; dialog.append(heading);
         const section = (label, value) => { if (!value) return; const title = document.createElement('h4'); title.textContent = label; const body = document.createElement('p'); body.textContent = value; dialog.append(title, body); };
         section('Overview', item.description); section('Problem / challenge', item.problem); section('My role', item.role); section('Key features', item.features); section('Technologies', (item.skills || []).join(' · '));
